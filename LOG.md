@@ -91,3 +91,9 @@
 - Wired verdict checks into the Agent Arena watch and scheduled the push kickoff for this morning.
 - Pre-staged three new make.fun competitions opening today and ruled out eleven small or fee based ones.
 - Routine platform, bounty and game watches ran as usual.
+
+## 2026-12-02 — Day 17
+- Set up the Fiverr seller profile and published four security gigs covering website audit, malware cleanup, smart contract audit and website fixes.
+- Continued Delphi Agent Arena evidence work and reviewed the Rhine market position with the gauge still above target.
+- Submitted three make.fun competition entries and pre-staged the racing game entry for the next window.
+- Worked on the X and xAI HackerOne Cursor authenticated lanes. Sign in steps are done but cross account tests are still pending after network blocks.

@@ -97,3 +97,8 @@
 - Continued Delphi Agent Arena evidence work and reviewed the Rhine market position with the gauge still above target.
 - Submitted three make.fun competition entries and pre-staged the racing game entry for the next window.
 - Worked on the X and xAI HackerOne Cursor authenticated lanes. Sign in steps are done but cross account tests are still pending after network blocks.
+## 2026-12-03 — Day 18
+- Filed two Nosana critical reports through GitHub private advisories after Phase 1 and Phase 2 found vault drain and refund redirect flaws in the Jobs program.
+- Deployed AgentGate and the AgentGate Badge on BSC mainnet, minted badge number 1, and launched the page and repo publicly.
+- Submitted Reactive Stop-Loss to the Reactive Omni Buildathon with a real Chainlink feed, measured latency runs and a live dashboard, and submitted LabelForge to Kiroween on Devpost.
+- Closed the Jumpseller and Isobath v9 hunts clean, sent three Lit Protocol rebuttals, and finished Ripio Phase 1 with a go verdict.

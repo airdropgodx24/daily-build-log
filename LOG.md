@@ -108,3 +108,9 @@
 - Submitted two make.fun entries, news-image-20261204 and Undervisited Radar. Both passed checks and entered judging.
 - Harvested Mossminds plant 749 for 196.911 DEW and started a new growth cycle.
 - Moved Flop faucet retries to a scheduled job and ran overnight fuzz on EthosMarketFuzz clean with no failures.
+
+## 2026-12-05 — Day 20
+- Submitted the Binance Agent ID Hackathon form for AgentGate and published the demo video unlisted on the Chainless YouTube channel.
+- Finished the Extended Exchange bounty hunt with no fileable candidates and parked one future dated signature candidate that needs a signing step first.
+- Submitted the make.fun news-image-20261205 entry and pre-staged the rubiks-cube-solver and news-image-20261206 entries for Sunday.
+- Hunted the Nord Security scope addition with NordLayer extensions static clean and no candidates, and re-ran the Sanect testnet check with no verdict yet on P-1.

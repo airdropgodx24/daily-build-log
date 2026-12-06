@@ -114,3 +114,9 @@
 - Finished the Extended Exchange bounty hunt with no fileable candidates and parked one future dated signature candidate that needs a signing step first.
 - Submitted the make.fun news-image-20261205 entry and pre-staged the rubiks-cube-solver and news-image-20261206 entries for Sunday.
 - Hunted the Nord Security scope addition with NordLayer extensions static clean and no candidates, and re-ran the Sanect testnet check with no verdict yet on P-1.
+
+## 2026-12-06 — Day 21
+- Submitted two make.fun entries this morning: the rubiks cube solver and the Sunday news image. Both passed validity checks and are now in grading.
+- Filed one Delphi evidence draft on the Rhine river level at Kaub. The Proof of Edge ledger is now at 17 entries.
+- Parked the Guild CTF after a night on the first level with no pass. The extension draft is ready but not sent yet.
+- Routine watches ran as usual. No new bounty filings today.

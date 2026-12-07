@@ -120,3 +120,9 @@
 - Filed one Delphi evidence draft on the Rhine river level at Kaub. The Proof of Edge ledger is now at 17 entries.
 - Parked the Guild CTF after a night on the first level with no pass. The extension draft is ready but not sent yet.
 - Routine watches ran as usual. No new bounty filings today.
+
+## 2026-12-07 — Day 22
+- Tether WDK B1 filed via GitHub private reporting as GHSA-82wp-69fc-25r8 (High, Triage), with follow-up nudges sent to Tether.
+- Submitted two make.fun entries: a rubiks-cube solver ($150 pot) and a news-image build ($100 pot); the point-and-click entry is grading queued, result due 22 Dec.
+- Delphi scan: Rhine Kaub 75cm Yes submitted and queued; Proof of Edge ledger now at 20 entries with 2 fired.
+- Flop fee watch still blocked, fees above the gate and HALT unchanged; Mossminds plant tended to stage 5.

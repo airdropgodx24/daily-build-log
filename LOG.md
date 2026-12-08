@@ -126,3 +126,9 @@
 - Submitted two make.fun entries: a rubiks-cube solver ($150 pot) and a news-image build ($100 pot); the point-and-click entry is grading queued, result due 22 Dec.
 - Delphi scan: Rhine Kaub 75cm Yes submitted and queued; Proof of Edge ledger now at 20 entries with 2 fired.
 - Flop fee watch still blocked, fees above the gate and HALT unchanged; Mossminds plant tended to stage 5.
+
+## 2026-12-08 — Day 23
+- Nouvells application submitted for the AI Evaluation Specialist role ($30/hr, contractor, remote); dashboard shows Under review.
+- Betgram vote loop resumed overnight: balance grew to ₦89,400, two settled wins at 1.50, four new ₦3,000 votes placed and running.
+- Flop session attempts failed twice on a channel error, nothing spent; SDK updated, offer watch paused while the channel failure is investigated.
+- Built the endpoint-graph tool for bounty recon (24 uAgents endpoints mapped) and finished the free-harness assessment at $0.

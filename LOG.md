@@ -132,3 +132,9 @@
 - Betgram vote loop resumed overnight: balance grew to ₦89,400, two settled wins at 1.50, four new ₦3,000 votes placed and running.
 - Flop session attempts failed twice on a channel error, nothing spent; SDK updated, offer watch paused while the channel failure is investigated.
 - Built the endpoint-graph tool for bounty recon (24 uAgents endpoints mapped) and finished the free-harness assessment at $0.
+
+## 2026-12-09 — Day 24
+- Marginfi C1 filed just after midnight, judged duplicate by 00:31, $0; Netlify H-1 closed as Informative and the H-3 leakage follow-up sent.
+- Pinterest write token obtained and verified, then 39 mutation probes run with one borderline save-oracle candidate drafted, nothing filed.
+- Launchline.tech DNS switched to Porkbun with GitHub Pages records in place; Water-Link and Kinepolis Phase 1 and 2 closed with zero candidates.
+- Betgram loop banked 14 wins of 14, balance up to 303,750 naira.

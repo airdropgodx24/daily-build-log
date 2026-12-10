@@ -138,3 +138,10 @@
 - Pinterest write token obtained and verified, then 39 mutation probes run with one borderline save-oracle candidate drafted, nothing filed.
 - Launchline.tech DNS switched to Porkbun with GitHub Pages records in place; Water-Link and Kinepolis Phase 1 and 2 closed with zero candidates.
 - Betgram loop banked 14 wins of 14, balance up to 303,750 naira.
+
+## 2026-12-10 — Day 25
+
+- Launchline.tech restored and confirmed active after the GitHub Pages fix, cert issued.
+- Chainlit C7 published as CVE-2026-120492 with credit to airdropgodx24; C6 fix credited to another reporter.
+- make.fun sweep built two entries (azazex one-liner and boost-x daily) and pre-staged a third; boost-x needs my X posts before 21:00 WAT.
+- New bounties surfaced: Ticko, MyFitnessPal, Sqills; all three Phase 1+2 attempts stopped and parked, and Betgram loop restarted with balance ₦583,550.

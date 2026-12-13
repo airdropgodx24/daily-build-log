@@ -158,3 +158,9 @@
 - Sent a medium severity report to jishie about a hidden ceiling leaking in offer errors; receipt confirmation is still pending.
 - Ran authenticated cross tenant tests on Socket.dev with two test orgs; no cross org access was found in the lanes the free plan allows.
 - Retried the Minerva private reports three times; GitHub's daily private report limit blocked them each time, so they stay queued.
+
+## 2026-12-13 — Day 28
+- Continued Buylinka authenticated role testing across Viewer and Editor, with Writer setup done and its matrix blocked at sign-in.
+- Added a coverage ledger hard gate so bounty phases cannot close with unassessed lanes.
+- Gate-checked new bounty leads and wrote a rebuttal playbook for a filed report while waiting on the vendor reply.
+- Monitoring and platform watches ran as usual.

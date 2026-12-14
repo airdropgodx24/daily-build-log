@@ -164,3 +164,9 @@
 - Added a coverage ledger hard gate so bounty phases cannot close with unassessed lanes.
 - Gate-checked new bounty leads and wrote a rebuttal playbook for a filed report while waiting on the vendor reply.
 - Monitoring and platform watches ran as usual.
+
+## 2026-12-14 — Day 29
+- Filed two High reports on Bron and sent three Low reports on UUPAY; both are now awaiting triage.
+- Submitted the GLASS HARBOR entry on make.fun after the final checks passed.
+- Ran Fourthwall Phase 1 and free lane Phase 2 testing across two test shops, then parked it not complete with the blockers named.
+- Started Wallarm Phase 1 and bounded Phase 2 checks on the audit hosts; no candidate found yet.

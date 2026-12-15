@@ -170,3 +170,9 @@
 - Submitted the GLASS HARBOR entry on make.fun after the final checks passed.
 - Ran Fourthwall Phase 1 and free lane Phase 2 testing across two test shops, then parked it not complete with the blockers named.
 - Started Wallarm Phase 1 and bounded Phase 2 checks on the audit hosts; no candidate found yet.
+
+## 2026-12-15 — Day 30
+- Filed a follow-up security report to Shift Crypto and posted a rebuttal on an Inverse Finance submission.
+- Continued CodeRabbit audit setup and lower-privilege access checks across two test accounts.
+- Reviewed six new bug bounty programme leads and kept the existing queue order.
+- Monitoring and platform watches ran as usual.
